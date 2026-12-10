@@ -5,8 +5,8 @@ import styles from "./home-about.module.css";
 const SOCIALS = [
   {
     name: "Instagram",
-    handle: "@pixel.sound_pantallas",
-    href: "https://www.instagram.com/pixel.sound_pantallas/",
+    handle: "@pixelsoundhmo",
+    href: "https://www.instagram.com/pixelsoundhmo/",
     icon: (
       <svg
         viewBox="0 0 24 24"
@@ -43,8 +43,8 @@ const SOCIALS = [
   },
   {
     name: "WhatsApp",
-    handle: "662 228 8930",
-    href: "https://wa.me/5216622288930",
+    handle: "662 174 8111",
+    href: "https://wa.me/5216621748111",
     icon: (
       <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
         <path d="M12 3a9 9 0 0 0-7.7 13.6L3 21l4.5-1.2A9 9 0 1 0 12 3zm4.4 12.4c-.2.5-1.1 1-1.5 1-.4.1-.9.1-1.4-.1-.3-.1-.8-.3-1.3-.5-2.3-1-3.8-3.3-3.9-3.5-.1-.2-.9-1.2-.9-2.3s.6-1.6.8-1.8c.2-.2.4-.3.6-.3h.4c.1 0 .3 0 .5.4l.7 1.6c.1.1.1.3 0 .4l-.3.4-.3.4c-.1.1-.2.2-.1.4.1.2.6 1 1.3 1.6.9.8 1.6 1 1.9 1.2.2.1.4.1.5-.1l.7-.9c.2-.2.3-.2.5-.1l1.6.8c.2.1.4.2.4.3.1.1.1.6-.1 1.1z" />

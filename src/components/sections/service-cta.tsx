@@ -1,6 +1,6 @@
 import styles from "./service-cta.module.css";
 
-const WHATSAPP = "https://wa.me/5216622288930";
+const WHATSAPP = "https://wa.me/5216621748111";
 
 type Props = {
   /* Mensaje que ya va escrito al abrir WhatsApp. */

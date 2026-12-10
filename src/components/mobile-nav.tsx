@@ -8,7 +8,7 @@ import { SERVICE_GROUPS } from "@/lib/services";
 import { ServiceLink } from "./service-link";
 import styles from "./mobile-nav.module.css";
 
-const WHATSAPP_URL = "https://wa.me/5216622288930";
+const WHATSAPP_URL = "https://wa.me/5216621748111";
 
 // Menu de hamburguesa: sustituye a la barra de enlaces en pantallas chicas.
 // El panel cubre la ventana, bloquea el scroll de fondo mientras esta

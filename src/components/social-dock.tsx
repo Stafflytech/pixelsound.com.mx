@@ -5,7 +5,7 @@ import { usePathname } from "next/navigation";
 import { useEffect, useState } from "react";
 import styles from "./social-dock.module.css";
 
-const WHATSAPP_URL = "https://wa.me/5216622288930";
+const WHATSAPP_URL = "https://wa.me/5216621748111";
 
 // Las mismas cuentas que lista Nosotros, apiladas sobre la burbuja.
 const REDES = [
@@ -20,7 +20,7 @@ const REDES = [
   },
   {
     nombre: "Instagram",
-    href: "https://www.instagram.com/pixel.sound_pantallas/",
+    href: "https://www.instagram.com/pixelsoundhmo/",
     icono: (
       <svg
         viewBox="0 0 24 24"

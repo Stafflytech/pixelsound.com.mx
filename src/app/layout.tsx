@@ -51,6 +51,7 @@ export default function RootLayout({
           rel="preload"
           as="image"
           href="/images/hero-banner-poster.jpg"
+          media="(min-width: 901px), (orientation: landscape)"
           fetchPriority="high"
         />
       </head>

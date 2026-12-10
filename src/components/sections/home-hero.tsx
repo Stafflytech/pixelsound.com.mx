@@ -1,7 +1,7 @@
 import { HomeHeroMedia } from "./home-hero-media";
 import styles from "./home-hero.module.css";
 
-const WHATSAPP_URL = "https://wa.me/5216622288930";
+const WHATSAPP_URL = "https://wa.me/5216621748111";
 
 export function HomeHero() {
   return (

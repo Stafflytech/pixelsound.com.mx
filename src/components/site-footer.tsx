@@ -6,7 +6,7 @@ import styles from "./site-footer.module.css";
 const SOCIALS = [
   {
     name: "Instagram",
-    href: "https://www.instagram.com/pixel.sound_pantallas/",
+    href: "https://www.instagram.com/pixelsoundhmo/",
     icon: (
       <svg
         viewBox="0 0 24 24"
@@ -109,12 +109,12 @@ export function SiteFooter() {
               <li>
                 <span className={styles.contactLabel}>WhatsApp</span>
                 <a
-                  href="https://wa.me/5216622288930"
+                  href="https://wa.me/5216621748111"
                   target="_blank"
                   rel="noopener noreferrer"
                   className={styles.contactValue}
                 >
-                  662 228 8930
+                  662 174 8111
                 </a>
               </li>
               <li>

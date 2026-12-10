@@ -153,7 +153,7 @@ const MESSAGES = {
   circuito: "Hola, me interesa el circuito cerrado.",
 };
 
-const WHATSAPP = "https://wa.me/5216622288930";
+const WHATSAPP = "https://wa.me/5216621748111";
 
 // Nombre visible de cada formato.
 const NAMES = {
